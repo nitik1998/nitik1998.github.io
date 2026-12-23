@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-work-experience",
           title: "work experience",
-          description: "~3 years of full-time AI experience across healthcare, fintech, and autonomous driving, plus research roles during my studies.",
+          description: "Real2Sim2Real robotics at Guild, ~3 years of full-time AI across healthcare, fintech, and autonomous driving, plus research roles during my studies.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/industry-experience/";
@@ -151,6 +151,9 @@ ninja.data = [{
           section: "News",},{id: "news-began-research-at-johns-hopkins-medicine-on-deep-learning-for-mri-enhancement-and-segmentation",
           title: 'Began research at Johns Hopkins Medicine on deep learning for MRI enhancement and...',
           description: "",
+          section: "News",},{id: "news-joined-guild-robotics-as-an-applied-robotics-researcher-working-on-real2sim2real-for-autonomous-robots",
+          title: 'Joined Guild Robotics as an Applied Robotics Researcher, working on Real2Sim2Real for autonomous...',
+          description: "",
           section: "News",},{id: "projects-cardiac-mri-coronary-localization",
           title: 'Cardiac MRI Coronary Localization',
           description: "Deep learning to automatically localize coronary arteries in cardiac MRI — research at Johns Hopkins Medicine.",
@@ -161,6 +164,11 @@ ninja.data = [{
           description: "Do text-to-image diffusion models carry affordance? Probing FLUX &amp; Cosmos verb-conditioned cross-attention against ground-truth affordance heatmaps.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/01_affordance_in_the_wild/";
+            },},{id: "projects-real2sim2real-for-autonomous-robots",
+          title: 'Real2Sim2Real for Autonomous Robots',
+          description: "Rebuild the real site in simulation, prove the robot there, then bring it back to real hardware, from compact AMRs to multi-ton forklifts.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/02_sim2real/";
             },},{id: "projects-pave-probing-affordance-in-vla-encoders",
           title: 'PAVE — Probing Affordance in VLA Encoders',
           description: "Do vision-language-action models keep the affordance signal of their foundation encoders? A study of class-asymmetric degradation, its mechanism, and a lightweight recovery.",
