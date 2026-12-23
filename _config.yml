@@ -9,11 +9,11 @@ last_name: Jain
 contact_note: >
   Feel free to reach out via email for research collaborations or discussions.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Robotics researcher at Johns Hopkins University specializing in Machine Learning, Computer Vision, Healthcare AI, and Autonomous Systems.
+  Roboticist at Johns Hopkins University working on robot policy learning, Real2Sim2Real, digital twins, computer vision, and medical AI.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: robotics, computer-vision, machine-learning, deep-learning, autonomous-systems, healthcare-ai, perception, slam # add your own keywords or leave empty
+keywords: robotics, robot-learning, sim2real, real2sim2real, digital-twin, computer-vision, machine-learning, deep-learning, autonomous-systems, healthcare-ai, perception, slam # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🤖 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -71,9 +71,9 @@ max_width: 1200px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: https://nitik1998.github.io/assets/img/projects/daksh_maze.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification

@@ -6,7 +6,6 @@ img: /assets/img/projects/saffron.jpg
 importance: 1
 category: Applied AI & Hardware
 slides: /assets/pdf/reports/saffron_patent_slides.pdf
-report: /assets/pdf/reports/saffron_patent_report.pdf
 award: "Silver Medal — 7th Inter-IIT Tech Meet; now patented (No. 564565)"
 ---
 
@@ -23,7 +22,7 @@ Manual saffron stigma separation is labor intensive and limits throughput for gr
 - Built a prototype and validated the workflow for agricultural handling.
 - Quantified projected productivity and economics for practical adoption.
 
-{% include figure.liquid loading="lazy" path="assets/img/projects/saffron_line.jpg" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="lazy" path="assets/img/projects/saffron.jpg" class="img-fluid rounded z-depth-1" %}
 <div class="caption">CAD of the separator assembly line — the design later filed as Indian Patent No. 564565 and taken toward commercialization with the University of Kashmir.</div>
 
 ## Outcomes

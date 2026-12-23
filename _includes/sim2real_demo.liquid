@@ -1,0 +1,8 @@
+{% comment %} Interactive Sim2Real demo. Needs assets/js/sim2real-demo.js on the page. {% endcomment %}
+<div class="s2r" data-sim2real>
+  <canvas width="960" height="540" role="img" aria-label="Simulated robot driving a planned path around obstacles"></canvas>
+  <div class="s2r-bar">
+    <label>Reality gap <input type="range" min="0" max="100" value="50" aria-label="Reality gap" /></label>
+    <span data-status aria-live="off">Planning…</span>
+  </div>
+</div>

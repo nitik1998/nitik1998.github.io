@@ -56,6 +56,20 @@ cv:
           - Lead AI Researcher, Team VISiON (autonomous ground vehicles)
 
     Experience:
+      - company: Guild Robotics
+        position: Applied Robotics Researcher
+        start_date: 2026-08
+        end_date: Present
+        summary: Real2Sim2Real autonomy and robot learning across form factors, from compact AMRs to multi-ton autonomous forklifts.
+        highlights:
+          - "Sim2Real: Built a MuJoCo digital twin that runs the robot's own code software-in-the-loop, calibrated to within ~1% of spec axle loads, to validate autonomy in simulation before deploying it on hardware"
+          - "Motion Planning: Raised route success from 88% to 99% over 2,268 simulated routes with a Hybrid A* planner"
+          - "Real2Sim: Reconstructed real sites as 3D Gaussian Splats from robot video, within 1% of tape measurements"
+          - "State Estimation: Deployed visual-inertial-wheel odometry (OKVIS2-X) on NVIDIA Jetson Orin across form factors"
+          - "Cut stationary pose drift by 98% on 9.6 km of recorded drives with a bundle-adjustment estimator"
+          - "Benchmarked cuVSLAM, Photo-SLAM, and MapAnything against Isaac Sim ground truth and real robot data"
+          - "Robot Learning: Developing vision-based manipulation policies (Diffusion Policy, ACT) for Sim2Real transfer"
+
       - company: Swiffylabs.ai
         position: Lead AI Engineer
         location: Bangalore, India
@@ -333,7 +347,7 @@ cv:
       - name: Programming
         level: Expert
         icon: fa-solid fa-code
-        keywords: "Python, C/C++, MATLAB, SQL, Bash"
+        keywords: "Python, C/C++, Rust, MATLAB, SQL, Bash"
 
       - name: Machine Learning
         level: Expert
@@ -348,7 +362,7 @@ cv:
       - name: Robotics
         level: Expert
         icon: fa-solid fa-robot
-        keywords: "ROS / ROS2, Gazebo, MoveIt, SLAM, Visual Odometry, Sensor Fusion, Occupancy Mapping, Motion Planning"
+        keywords: "ROS / ROS2, Isaac Sim, MuJoCo, Gazebo, MoveIt, NVIDIA Jetson, OKVIS2-X, VINS-Mono, SLAM, Visual Odometry, Sensor Fusion, Occupancy Mapping, Motion Planning"
 
       - name: Tools
         level: Advanced

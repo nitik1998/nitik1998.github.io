@@ -2,7 +2,7 @@
 layout: page
 title: Cardiac MRI Coronary Localization
 description: Deep learning to automatically localize coronary arteries in cardiac MRI — research at Johns Hopkins Medicine.
-img: /assets/img/12.jpg
+img: /assets/img/projects/cardiac.jpg
 importance: 1
 category: Computer Vision & Perception
 featured: true
@@ -12,6 +12,9 @@ tldr: "Deep learning to automatically localize coronary arteries in cardiac MRI 
 ---
 
 **Ongoing research at Johns Hopkins Medicine**, with [Dr. Mike Schär](https://profiles.hopkinsmedicine.org/provider/mike-schar/2777094), while I pursue my MSE in Robotics at JHU.
+
+{% include figure.liquid loading="eager" path="assets/img/projects/cardiac.jpg" alt="3D heart with its coronary arteries highlighted and a point marked where each MRI slice crosses them" class="img-fluid rounded z-depth-1" %}
+<div class="caption">The idea: find where each coronary artery crosses every MRI slice. 3D illustration, not patient data. Heart model: <a href="https://sketchfab.com/3d-models/realistic-human-heart-3f8072336ce94d18b3d0d055a1ece089">Realistic Human Heart</a> by neshallads (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), arteries and slices added.</div>
 
 ## Problem
 

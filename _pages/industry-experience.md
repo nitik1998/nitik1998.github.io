@@ -2,16 +2,39 @@
 layout: page
 title: work experience
 permalink: /industry-experience/
-description: ~3 years of full-time AI experience across healthcare, fintech, and autonomous driving, plus research roles during my studies.
+description: Real2Sim2Real robotics at Guild, ~3 years of full-time AI across healthcare, fintech, and autonomous driving, plus research roles during my studies.
 nav: true
 nav_order: 4
 ---
 
 <div class="xp-intro">
-  <p class="xp-lead"><strong>Applied-AI engineer and researcher with ~3 years of full-time experience taking machine learning from research into production</strong> — across medical imaging, fintech, and autonomous systems.</p>
-  <p>I've worked across the full arc of bringing AI into the real world: the <strong>founding engineer</strong> who turns an open-ended brief into a deployed product, the <strong>research scientist</strong> who pushes models past the prior state of the art, and the <strong>technical lead</strong> who aligns engineering, clients, and compliance around delivery. My work spans medical imaging where errors carry clinical weight, regulated fintech where systems must be trustworthy at scale, and autonomous driving where perception has to fail gracefully.</p>
+  <p class="xp-lead"><strong>Roboticist and applied-AI engineer taking systems from simulation and research into the real world</strong>, across robotics, medical imaging, and fintech.</p>
+  <p>I've worked across the full arc of bringing AI into the real world: the <strong>founding engineer</strong> who turns an open-ended brief into a deployed product, the <strong>research scientist</strong> who pushes models past the prior state of the art, and the <strong>technical lead</strong> who aligns engineering, clients, and compliance around delivery. My work spans robots where a simulated result has to hold up on real hardware, medical imaging where errors carry clinical weight, regulated fintech where systems must be trustworthy at scale, and autonomous driving where perception has to fail gracefully.</p>
   <p>What ties it together is a consistent operating mode: <strong>turning ambiguous, high-stakes problems into reliable systems</strong>, at the intersection of research rigor and engineering pragmatism — and a research foundation built through my studies at IIT Kanpur and now Johns Hopkins.</p>
-  <p class="xp-seeking">Currently seeking <strong>Applied Research</strong> roles and <strong>high-impact roles at early-stage startups</strong>.</p>
+  <p class="xp-seeking">Currently seeking <strong>Robotics and Applied Research</strong> roles and <strong>high-impact roles at early-stage startups</strong>.</p>
+</div>
+
+<h2 class="xp-section">$ ls ~/robotics</h2>
+
+<div class="xp-timeline">
+
+  <div class="xp-node">
+    <div class="xp-marker"><img src="{{ '/assets/img/logos/guild.svg' | relative_url }}" alt="Guild Robotics" /></div>
+    <div class="xp-content">
+      <div class="xp-head"><span class="xp-role">Applied Robotics Researcher</span> · <span class="xp-org">Guild Robotics</span><span class="xp-date">Aug 2026 – Present</span></div>
+      <p class="xp-pitch">Real2Sim2Real autonomy and robot learning across form factors, from compact AMRs to multi-ton autonomous forklifts.</p>
+      <ul>
+        <li><strong>Sim2Real:</strong> Built a MuJoCo digital twin that runs the robot's own code software-in-the-loop, calibrated to within <strong>~1%</strong> of spec axle loads, to validate autonomy in simulation before deploying it on hardware.</li>
+        <li><strong>Motion Planning:</strong> Raised route success from <strong>88% to 99%</strong> over 2,268 simulated routes with a Hybrid A* planner.</li>
+        <li><strong>Real2Sim:</strong> Reconstructed real sites as 3D Gaussian Splats from robot video, within <strong>1%</strong> of tape measurements.</li>
+        <li><strong>State Estimation:</strong> Deployed visual-inertial-wheel odometry (OKVIS2-X) on NVIDIA Jetson Orin across form factors.</li>
+        <li>Cut stationary pose drift by <strong>98%</strong> on 9.6 km of recorded drives with a bundle-adjustment estimator.</li>
+        <li>Benchmarked cuVSLAM, Photo-SLAM, and MapAnything against Isaac Sim ground truth and real robot data.</li>
+        <li><strong>Robot Learning:</strong> Developing vision-based manipulation policies (Diffusion Policy, ACT) for Sim2Real transfer.</li>
+      </ul>
+    </div>
+  </div>
+
 </div>
 
 <h2 class="xp-section">$ ls ~/full-time</h2>

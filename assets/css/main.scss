@@ -328,6 +328,7 @@
 
     p {
       margin: 0;
+      color: #e6edf3;
     }
     .t-prompt {
       color: #3fb950;
@@ -335,7 +336,7 @@
       margin-right: 0.5rem;
       white-space: nowrap;
     }
-    .t-out {
+    p.t-out {
       color: #9fb1c1;
       padding-left: 0.2rem;
     }
@@ -1331,5 +1332,44 @@ html[data-theme="dark"] .xp-tag.int {
     margin: 0;
     font-size: 0.88rem;
     opacity: 0.75;
+  }
+}
+
+/* ---- Sim2Real demo ---- */
+.s2r {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #0b0e14;
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    cursor: crosshair;
+  }
+}
+.s2r-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.2rem 1rem;
+  padding: 0.45rem 0.8rem;
+  border-top: 1px solid #263044;
+  font-size: 0.78rem;
+  color: #c3ccda;
+  label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+  }
+  label,
+  span {
+    color: #c3ccda;
+  }
+  input {
+    width: 90px;
+    accent-color: #3ddc97;
   }
 }

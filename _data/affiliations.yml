@@ -18,6 +18,10 @@ education:
     logo: iiith
 
 experience:
+  - name: Guild Robotics
+    short: Guild
+    url: https://www.guildrobotics.ai/
+    logo: guild
   - name: Swiffylabs.ai
     short: Swiffylabs
     url: https://www.swiffylabs.com/
